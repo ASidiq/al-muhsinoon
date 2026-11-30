@@ -12,3 +12,6 @@ TODO.md
 
 # Design handoff reference files (local only)
 design_handoff_anniversary_page/
+
+# JetBrains IDE settings
+.idea/
