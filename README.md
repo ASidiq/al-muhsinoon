@@ -103,7 +103,7 @@ Two deliberate wrinkles:
 - **Anniversary page (`/anniversary`).** The awardee names are transcribed from page 24 of the magazine, with the client's corrections applied.
 - **"From the day" is built but hidden.** Set `SHOW_FROM_THE_DAY = true` in `src/data/anniversary.ts` once the photos and video from the event are ready, and replace the placeholder tiles in `src/pages/anniversary/index.astro` with the real media first.
 - To replace the magazine, swap the page images in `src/assets/magazine/` and the PDF in `public/magazine/`, then update `MAGAZINE_PAGE_COUNT` and `PAGE_LABELS` in `src/data/anniversary.ts`.
-- Weekly Rhythm times live in the `items` array in `src/components/Rhythm.astro`. They follow the approved design; Qur'an School is the same as the Madrasa in `src/data/programmes.ts`, so change both together.
+- Weekly Rhythm times live in the `items` array in `src/components/Rhythm.astro`. The centre confirmed these times; Qur'an School is the same as the Madrasa in `src/data/programmes.ts`, so change both together.
 - Visit details (address, opening hours) in `src/components/Visit.astro` are written as honest placeholders — update them with the centre's real contact details before launch.
 
 ## Screenshot workflow
