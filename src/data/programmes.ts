@@ -70,7 +70,7 @@ export const programmes: Programme[] = [
     slug: "madrasa",
     title: "Madrasa",
     summary: "Weekend Qur'an and Islamic studies for children and young people.",
-    body: "Weekend Qur'an and Islamic studies classes for children and young people. Saturday Madrasa and Sunday Madrasa each run from 1:00pm to 3:00pm, teaching Qur'anic recitation, Islamic knowledge, and good character in a welcoming environment.",
+    body: "Weekend Qur'an and Islamic studies classes for children and young people. Saturday Madrasa and Sunday Madrasa each run from 12:00pm to 3:00pm, teaching Qur'anic recitation, Islamic knowledge, and good character in a welcoming environment.",
     icon: FaBookQuran,
     gallery: [
       {
